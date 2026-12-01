@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6ef">
+  <meta name="description" content="Свежие салаты, напитки и горячие блюда. Выберите любимое и соберите заказ.">
+  <title>Вкусный перерыв — меню</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Вкусный перерыв — на главную">
+      <span class="brand-mark" aria-hidden="true">в</span>
+      <span>вкусный<br>перерыв</span>
+    </a>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="#menu">Меню</a>
+      <a href="#about">О нас</a>
+    </nav>
+    <button class="cart-button" id="open-cart" type="button" aria-label="Открыть корзину">
+      <span aria-hidden="true">Корзина</span>
+      <span class="cart-count" id="cart-count">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> вкусно и по-домашнему</p>
+        <h1 id="hero-title">Хороший день<br>начинается <em>со вкуса.</em></h1>
+        <p class="hero-description">Освежающие напитки, сочные салаты и любимые горячие блюда — выбирайте, что сегодня порадует.</p>
+        <a class="primary-link" href="#menu">Выбрать блюдо <span aria-hidden="true">↘</span></a>
+        <div class="hero-note"><span aria-hidden="true">✳</span> Готовим с заботой каждый день</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun-shape"></div>
+        <div class="hero-plate">
+          <span class="hero-food">🥗</span>
+          <span class="plate-sparkle sparkle-one">✳</span>
+          <span class="plate-sparkle sparkle-two">✦</span>
+        </div>
+        <span class="floating-label label-top">свежие<br>ингредиенты</span>
+        <span class="floating-label label-bottom">с любовью<br>к каждому блюду</span>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">что сегодня вкусного?</p>
+          <h2 id="menu-title">Наше меню<span class="heading-period">.</span></h2>
+        </div>
+        <p class="section-aside">Просто выберите любимое<br>и добавьте в корзину</p>
+      </div>
+
+      <div class="menu-grid">
+        <article class="menu-card card-mojito">
+          <div class="dish-visual visual-mojito"><span aria-hidden="true">🍹</span><span class="visual-caption">свежесть<br>в каждом глотке</span></div>
+          <div class="dish-info">
+            <div class="dish-title-row"><h3>Мохито</h3><span class="dish-price">650 <small>тг</small></span></div>
+            <p class="dish-description">Освежающий напиток для хорошего настроения.</p>
+            <button class="add-button" type="button" data-add="mojito">Добавить <span aria-hidden="true">＋</span></button>
+          </div>
+        </article>
+
+        <article class="menu-card card-veggie">
+          <div class="dish-visual visual-veggie"><span aria-hidden="true">🥗</span><span class="visual-caption">ярко<br>и полезно</span></div>
+          <div class="dish-info">
+            <div class="dish-title-row"><h3>Салат с овощами</h3><span class="dish-price">800 <small>тг</small></span></div>
+            <p class="dish-description">Огурец, помидор, листья салата, оливки и фетакса.</p>
+            <button class="add-button" type="button" data-add="veggie">Добавить <span aria-hidden="true">＋</span></button>
+          </div>
+        </article>
+
+        <article class="menu-card card-milkshake">
+          <div class="dish-visual visual-milkshake"><span aria-hidden="true">🥤</span><span class="visual-caption">нежный<br>и молочный</span></div>
+          <div class="dish-info">
+            <div class="dish-title-row"><h3>Милкшейк</h3><span class="dish-price">800 <small>тг</small></span></div>
+            <p class="dish-description">Нежный молочный коктейль — маленькая радость дня.</p>
+            <button class="add-button" type="button" data-add="milkshake">Добавить <span aria-hidden="true">＋</span></button>
+          </div>
+        </article>
+
+        <article class="menu-card card-pasta">
+          <div class="dish-visual visual-pasta"><span aria-hidden="true">🍝</span><span class="visual-caption">тепло<br>и сытно</span></div>
+          <div class="dish-info">
+            <div class="dish-title-row"><h3>Макароны с сыром</h3><span class="dish-price">1 000 <small>тг</small></span></div>
+            <p class="dish-description">Любимое горячее блюдо с тянущимся сыром.</p>
+            <button class="add-button" type="button" data-add="pasta">Добавить <span aria-hidden="true">＋</span></button>
+          </div>
+        </article>
+
+        <article class="menu-card card-fruit">
+          <div class="dish-visual visual-fruit"><span aria-hidden="true">🍓</span><span class="visual-caption">фрукты<br>и ягоды</span></div>
+          <div class="dish-info">
+            <div class="dish-title-row"><h3>Фруктовый салат</h3><span class="dish-price">800 <small>тг</small></span></div>
+            <p class="dish-description">Яблоки, груши, бананы, йогурт, клубника и ежевика.</p>
+            <button class="add-button" type="button" data-add="fruit">Добавить <span aria-hidden="true">＋</span></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="order-section hidden" id="customer-order" aria-live="polite">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">ВАШ ЗАКАЗ</p>
+          <h2>Статус заказа</h2>
+        </div>
+      </div>
+      <div class="order-card customer-order-card" id="customer-order-content"></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <span class="about-icon" aria-hidden="true">✳</span>
+      <div>
+        <p class="eyebrow">маленькое удовольствие каждый день</p>
+        <h2>Еда, которая<br>делает день лучше.</h2>
+      </div>
+      <p class="about-copy">Выбирайте то, что хочется именно сейчас. Мы собрали в меню свежие, сытные и по-настоящему любимые блюда.</p>
+    </section>
+
+    <section class="seller-section" id="seller">
+      <div class="seller-intro">
+        <span class="seller-icon" aria-hidden="true">✳</span>
+        <div>
+          <p class="eyebrow">ТОЛЬКО ДЛЯ ПРОДАВЦА</p>
+          <h2>Панель продавца</h2>
+          <p>Новые заказы появляются здесь автоматически.</p>
+        </div>
+      </div>
+      <div class="seller-login" id="seller-login">
+        <label for="seller-code">Код продавца</label>
+        <div class="seller-login-row">
+          <input id="seller-code" type="password" inputmode="numeric" autocomplete="current-password" placeholder="Введите код" aria-label="Код продавца">
+          <button class="button button-dark" id="seller-login-button" type="button">Войти <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+      <div class="seller-dashboard hidden" id="seller-dashboard">
+        <div class="dashboard-heading">
+          <p class="dashboard-caption">ВСЕ ЗАКАЗЫ</p>
+          <button class="text-button" id="seller-logout" type="button">Выйти</button>
+        </div>
+        <div class="seller-orders" id="seller-orders"></div>
+      </div>
+      <p class="form-message" id="seller-message" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">в</span><span>вкусный<br>перерыв</span></a>
+    <p>С хорошим вкусом к каждому дню.</p>
+    <a href="#seller">Для продавца</a>
+  </footer>
+
+  <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-panel" id="cart-panel" aria-labelledby="cart-title" aria-hidden="true">
+    <div class="cart-header">
+      <div><p class="eyebrow">ваш выбор</p><h2 id="cart-title">Корзина</h2></div>
+      <button class="close-cart" id="close-cart" type="button" aria-label="Закрыть корзину">×</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-empty" id="cart-empty">
+      <span aria-hidden="true">🧺</span>
+      <p>Пока здесь пусто</p>
+      <span>Добавьте что-нибудь вкусное из меню.</span>
+    </div>
+    <div class="cart-footer" id="cart-footer" hidden>
+      <div class="cart-total"><span>Итого</span><strong id="cart-total">0 тг</strong></div>
+      <button class="checkout-button" id="checkout-button" type="button">Перейти к оплате <span aria-hidden="true">→</span></button>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop hidden" id="checkout-modal" role="presentation">
+    <section class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+      <button class="modal-close" id="close-checkout" type="button" aria-label="Закрыть">×</button>
+      <p class="eyebrow">ПОСЛЕДНИЙ ШАГ</p>
+      <h2 id="checkout-title">Оплата заказа</h2>
+      <p class="payment-copy">Переведите сумму заказа на номер Kaspi:</p>
+      <a class="phone-number" href="tel:+77714162887">+7 771 416 28 87</a>
+      <div class="payment-tip">
+        <span aria-hidden="true">✳</span>
+        <span><strong>Лучше оплатить через Kaspi</strong><br>После перевода нажмите кнопку ниже.</span>
+      </div>
+      <div class="checkout-summary" id="checkout-summary"></div>
+      <button class="button button-dark checkout-submit" id="submit-order" type="button">Я оплатил(а), отправить заказ <span aria-hidden="true">→</span></button>
+      <p class="form-message" id="checkout-message" role="status"></p>
+      <p class="payment-disclaimer">Оплата переводом проверяется продавцом вручную. Не отмечайте заказ оплаченным до перевода.</p>
+    </section>
+  </div>
+</body>
+</html>
